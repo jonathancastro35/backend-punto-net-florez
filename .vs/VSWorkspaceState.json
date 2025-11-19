@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\.config",
+    "\\bin\\Debug\\net9.0",
+    "\\Controllers",
+    "\\Data",
+    "\\DTOs",
+    "\\Migrations",
+    "\\Models",
+    "\\Properties"
+  ],
+  "SelectedNode": "\\Controllers\\ComprasController.cs",
+  "PreviewInSolutionExplorer": false
+}
